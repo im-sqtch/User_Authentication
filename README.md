@@ -1,8 +1,6 @@
 # User Authentication in Laravel 9
 
-A complete authentication flow written by hand in **Laravel 9**, without starter kits, to understand every step.
-
-> Learning project from 2022, kept public as part of my Laravel history. For my current work, see [TaskEz](https://github.com/im-sqtch/taskez) and my [profile](https://github.com/im-sqtch).
+A complete authentication flow built from scratch in **Laravel 9**, without starter kits: every step of the flow is custom code.
 
 ## What it does
 
